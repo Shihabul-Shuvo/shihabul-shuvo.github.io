@@ -95,13 +95,14 @@
           and Technology (AUST).
         </p>
         <p>
-          My research builds efficient, reliable deep learning for healthcare and vision &mdash; lightweight
-          segmentation networks, privileged-information distillation, and parameter-efficient adaptation of
-          foundation models. Through <strong>NIMISHES Lab</strong>, which I co-lead, I collaborate with researchers at
+          My research builds efficient, reliable machine learning for healthcare and vision &mdash; lightweight
+          segmentation networks, privileged-information distillation, parameter-efficient adaptation of
+          foundation models, and robust modeling of simultaneous EEG&ndash;fMRI. Through <strong>NIMISHES Lab</strong>, which I co-lead, I collaborate with researchers at
           the University of South Florida and the American University of Sharjah.
         </p>
-        <p class="interests"><strong>Interests:</strong> medical image analysis &middot; efficient deep learning
-          &middot; foundation-model adaptation &middot; reliable vision-language systems</p>
+        <p class="interests"><strong>Interests:</strong> medical image analysis &middot; multimodal neuroimaging
+          &middot; efficient deep learning &middot; foundation-model adaptation &middot; reliable vision-language
+          systems</p>
 
         <section class="home-section news" aria-labelledby="news-heading">
           <div class="section-head">
@@ -109,6 +110,9 @@
           </div>
 
           <ul class="news-list news-highlights">
+            <li><span class="news-date">Dec 2026</span>
+              <p><span class="news-badge">Accepted</span><span class="hl">NeuroState</span> (first author), on robust
+                attribution of transitions in simultaneous EEG&ndash;fMRI, accepted at the NeuroAI Workshop, AAAI 2027.</p></li>
             <li><span class="news-date">Nov 2026</span>
               <p><span class="news-badge">Accepted</span>Two papers accepted at IEEE/CVF WACV 2027 workshops:
                 <span class="hl">AquaProbe</span> (first author, MaCVi) and <span class="hl">Coupled or
@@ -119,14 +123,16 @@
             <li><span class="news-date">Oct 2026</span>
               <p><span class="news-badge review">Submitted</span>Three papers submitted to IEEE ISBI 2027, including
                 <span class="hl">APED-CXR</span> (first author).</p></li>
-            <li><span class="news-date">Sep 2026</span>
-              <p><span class="news-badge">Presented</span><span class="hl">WaveFoG</span> (first author) and
-                SleepEffFormer presented at IEEE BECITHCON 2026, Dhaka.</p></li>
           </ul>
 
           <details class="news-more">
-            <summary><span class="when-closed">Show all news (11)</span><span class="when-open">Show highlights only</span></summary>
+            <summary><span class="when-closed">Show all news (12)</span><span class="when-open">Show highlights only</span></summary>
             <ul class="news-list">
+              <li><span class="news-date">Dec 2026</span>
+                <p><span class="news-badge">Accepted</span><span class="hl">NeuroState: Robust Attribution of Neural
+                  Context Transitions under Delayed and Unreliable EEG&ndash;fMRI Observations</span> (first author)
+                  accepted at the 2nd International Workshop on Neuro for AI &amp; AI for Neuro (NeuroAI), AAAI 2027.
+                  <a href="https://github.com/Shihabul-Shuvo/NeuroState" target="_blank" rel="noopener noreferrer">Code</a></p></li>
               <li><span class="news-date">Nov 2026</span>
                 <p><span class="news-badge">Accepted</span><span class="hl">AquaProbe</span> (first author) accepted
                   at the 5th Workshop on Maritime Computer Vision (MaCVi), IEEE/CVF WACV 2027.
@@ -168,7 +174,7 @@
         <section class="home-section" aria-labelledby="pubs-heading">
           <div class="section-head">
             <h2 id="pubs-heading">Selected Publications</h2>
-            <a href="/publication/">All 9 papers &rarr;</a>
+            <a href="/publication/">All 10 papers &rarr;</a>
           </div>
           <div class="sel-pubs">
 
@@ -193,7 +199,27 @@
               </div>
             </article>
 
-
+            <article class="sel-pub">
+              <a class="pub-figure" href="/assets/img/publications/full/neurostate-architecture.webp"
+                aria-label="Enlarge figure for NeuroState" aria-haspopup="dialog"
+                data-figure-caption="NeuroState: switching generative model, local hypotheses, and the robust rule.">
+                <img src="/assets/img/publications/thumbnails/neurostate-architecture.webp" width="960" height="313"
+                  alt="NeuroState overview: EEG and fMRI features read out from a shared switching latent state; five hypotheses are scored and a robust rule returns a verdict and a forecast." loading="lazy" decoding="async" />
+              </a>
+              <div>
+                <h3><a href="https://github.com/Shihabul-Shuvo/NeuroState" target="_blank" rel="noopener noreferrer">NeuroState:
+                    Robust Attribution of Neural Context Transitions under Delayed and Unreliable EEG&ndash;fMRI
+                    Observations</a></h3>
+                <p class="authors"><strong>Md Shihabul Islam Shovo</strong>, Nishi Kanta Paul</p>
+                <p class="sel-venue"><em>NeuroAI Workshop, AAAI 2027</em></p>
+                <p class="tldr">Weighs neural regime switches against hemodynamic timing changes and artifacts, giving
+                  less than half as many overconfident verdicts on ambiguous events as Bayesian model selection.</p>
+                <div class="link-row">
+                  <span class="pill pill-accepted">Accepted</span>
+                  <a class="chip-link" href="https://github.com/Shihabul-Shuvo/NeuroState" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+                </div>
+              </div>
+            </article>
 
             <article class="sel-pub">
               <a class="pub-figure" href="/assets/img/publications/full/wavefog-architecture.webp"
