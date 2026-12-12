@@ -9,7 +9,7 @@
   <meta name="description"
     content="Peer-reviewed and in-progress research by Md Shihabul Islam Shovo across medical imaging, multimodal neuroimaging, wearable biosignals, lightweight deep learning, foundation-model adaptation, and vision-language agents — with NIMISHES Lab and ELITE Research Lab." />
   <meta name="keywords"
-    content="Md Shihabul Islam Shovo, publications, IEEE, WACV, AAAI, NeuroAI, medical imaging, deep learning, EEG, EEG-fMRI, wearable, Mamba, U-Net, LoRA, vision-language models, underwater vision" />
+    content="Md Shihabul Islam Shovo, publications, IEEE, WACV, AAAI, NeuroAI, MIDL, IPMI, medical imaging, deep learning, EEG, EEG-fMRI, wearable, Mamba, U-Net, LoRA, vision-language models, underwater vision" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://shihabul-shuvo.github.io/publication/" />
@@ -92,6 +92,16 @@
             <span class="venue-name">IEEE JBHI</span>
             <span class="venue-counts"><span class="vc vc-review">1 under review</span></span>
           </button></li>
+          <li><button type="button" class="venue" data-filter="venue:ipmi" aria-pressed="false">
+            <span class="venue-kind">Conference &middot; Medical image analysis</span>
+            <span class="venue-name">IPMI 2027</span>
+            <span class="venue-counts"><span class="vc vc-review">1 under review</span></span>
+          </button></li>
+          <li><button type="button" class="venue" data-filter="venue:midl" aria-pressed="false">
+            <span class="venue-kind">Conference &middot; Deep learning for medical imaging</span>
+            <span class="venue-name">MIDL 2027</span>
+            <span class="venue-counts"><span class="vc vc-review">2 under review</span></span>
+          </button></li>
           <li><button type="button" class="venue" data-filter="venue:isbi" aria-pressed="false">
             <span class="venue-kind">Conference &middot; Biomedical imaging</span>
             <span class="venue-name">IEEE ISBI 2027</span>
@@ -112,10 +122,10 @@
 
     <div class="container pub-toolbar" role="toolbar" aria-label="Filter publications">
       <div class="filter-chips">
-        <button type="button" class="filter" data-filter="all" aria-pressed="true">All <span>10</span></button>
+        <button type="button" class="filter" data-filter="all" aria-pressed="true">All <span>13</span></button>
         <button type="button" class="filter" data-filter="status:accepted" aria-pressed="false">Accepted <span>6</span></button>
-        <button type="button" class="filter" data-filter="status:review" aria-pressed="false">Under review <span>4</span></button>
-        <button type="button" class="filter" data-filter="first" aria-pressed="false">First author <span>5</span></button>
+        <button type="button" class="filter" data-filter="status:review" aria-pressed="false">Under review <span>7</span></button>
+        <button type="button" class="filter" data-filter="first" aria-pressed="false">First author <span>7</span></button>
       </div>
       <p class="filter-status" aria-live="polite"></p>
     </div>
@@ -280,7 +290,7 @@
     </section>
 
     <section class="container pub-group" data-group="review" aria-labelledby="h-review">
-      <h2 id="h-review">Under Review <span class="count">4</span></h2>
+      <h2 id="h-review">Under Review <span class="count">7</span></h2>
       <div class="pub-list">
         <article class="pub-card" id="lcm-unet" data-status="review" data-venue="jbhi" data-first="true">
           <a class="pub-figure" href="/assets/img/publications/full/lcm-unet-architecture.webp"
@@ -307,6 +317,22 @@
             </ul>
           </div>
         </article>
+        <article class="pub-card pub-brief" id="boundary-margin" data-status="review" data-venue="ipmi" data-first="true">
+          <div class="pub-body">
+            <div class="pub-badges"><span class="pill pill-review">Under review</span><span class="pill pill-first">First author</span></div>
+            <h3>Preserving Decisions, Not Gradients: Boundary-Margin Functional Memory for Replay-Free Continual Medical Image Segmentation</h3>
+            <p class="pub-authors"><strong>Md Shihabul Islam Shovo</strong>, Nishi Kanta Paul, Ciro Russo, Claudio Marrocco</p>
+            <p class="pub-venue">IPMI 2027</p>
+          </div>
+        </article>
+        <article class="pub-card pub-brief" id="dive" data-status="review" data-venue="midl" data-first="true">
+          <div class="pub-body">
+            <div class="pub-badges"><span class="pill pill-review">Under review</span><span class="pill pill-first">First author</span></div>
+            <h3>Deciding Before Refining: When Does Predicting a Refiner's Benefit Pay Off in Medical Image Segmentation?</h3>
+            <p class="pub-authors"><strong>Md Shihabul Islam Shovo</strong>, Nishi Kanta Paul, Henning M&uuml;ller</p>
+            <p class="pub-venue">MIDL 2027</p>
+          </div>
+        </article>
         <article class="pub-card" id="aped-cxr" data-status="review" data-venue="isbi" data-first="true">
           <a class="pub-figure" href="/assets/img/publications/full/aped-cxr-architecture.webp"
             aria-label="View architecture figure for APED-CXR" aria-haspopup="dialog"
@@ -330,6 +356,14 @@
                 <li>Diagnostic macro-AUC 0.815</li>
                 <li>11.1M parameters, 9.6 ms per image on an A100</li>
             </ul>
+          </div>
+        </article>
+        <article class="pub-card pub-brief" id="comaf-polyp" data-status="review" data-venue="midl" data-first="false">
+          <div class="pub-body">
+            <div class="pub-badges"><span class="pill pill-review">Under review</span></div>
+            <h3>CoMAF-Polyp: Calibrated Pseudo-Label Fusion for Semi-Supervised Polyp Segmentation</h3>
+            <p class="pub-authors">Nishi Kanta Paul, <strong>Md Shihabul Islam Shovo</strong>, Essam A. Rashed</p>
+            <p class="pub-venue">MIDL 2027</p>
           </div>
         </article>
         <article class="pub-card" id="band2net" data-status="review" data-venue="isbi" data-first="false">
